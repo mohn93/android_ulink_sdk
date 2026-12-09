@@ -1,17 +1,17 @@
 # Ulinkly Android SDK
 
-[Android (Kotlin) deep linking guide](https://ulink.ly/framework/android-kotlin) | [Docs](https://docs.ulink.ly/getting-started/android) | [Migrating from Firebase Dynamic Links](https://ulink.ly/migrate/firebase-dynamic-links) | [assetlinks.json validator](https://ulink.ly/tools/assetlinks-validator) | [Deep link tester](https://ulink.ly/tools/deep-link-tester)
+[Android (Kotlin) deep linking guide](https://ulink.ly/framework/android-kotlin?utm_source=github&utm_medium=readme&utm_campaign=sdk-android) | [Docs](https://docs.ulink.ly/getting-started/android?utm_source=github&utm_medium=readme&utm_campaign=sdk-android) | [Migrating from Firebase Dynamic Links](https://ulink.ly/migrate/firebase-dynamic-links?utm_source=github&utm_medium=readme&utm_campaign=sdk-android) | [assetlinks.json validator](https://ulink.ly/tools/assetlinks-validator?utm_source=github&utm_medium=readme&utm_campaign=sdk-android) | [Deep link tester](https://ulink.ly/tools/deep-link-tester?utm_source=github&utm_medium=readme&utm_campaign=sdk-android)
 
-The official Android SDK for [Ulinkly](https://ulink.ly), a deep linking platform and Firebase Dynamic Links replacement. It provides a comprehensive solution for creating, managing, and tracking dynamic links in Android applications. This SDK offers the same functionality as the Flutter ULink SDK, allowing you to create dynamic links, handle deep links, track user sessions, and manage installations.
+The official Android SDK for [Ulinkly](https://ulink.ly/?utm_source=github&utm_medium=readme&utm_campaign=sdk-android), a deep linking platform and Firebase Dynamic Links replacement. It provides a comprehensive solution for creating, managing, and tracking dynamic links in Android applications. This SDK offers the same functionality as the Flutter ULink SDK, allowing you to create dynamic links, handle deep links, track user sessions, and manage installations.
 
 ## ULink SDKs
 
 ULink ships native SDKs for every major mobile platform:
 
-- **iOS** — [`ULinkSDK`](https://docs.ulink.ly/getting-started/ios) (CocoaPods + SPM)
-- **Android** — [`ly.ulink:ulink-sdk`](https://docs.ulink.ly/getting-started/android) (Maven Central)
-- **Flutter** — [`flutter_ulink_sdk`](https://docs.ulink.ly/getting-started/flutter) (pub.dev)
-- **React Native / Expo** — [`@ulinkly/react-native`](https://docs.ulink.ly/getting-started/react-native) (npm)
+- **iOS** — [`ULinkSDK`](https://docs.ulink.ly/getting-started/ios?utm_source=github&utm_medium=readme&utm_campaign=sdk-android) (CocoaPods + SPM)
+- **Android** — [`ly.ulink:ulink-sdk`](https://docs.ulink.ly/getting-started/android?utm_source=github&utm_medium=readme&utm_campaign=sdk-android) (Maven Central)
+- **Flutter** — [`flutter_ulink_sdk`](https://docs.ulink.ly/getting-started/flutter?utm_source=github&utm_medium=readme&utm_campaign=sdk-android) (pub.dev)
+- **React Native / Expo** — [`@ulinkly/react-native`](https://docs.ulink.ly/getting-started/react-native?utm_source=github&utm_medium=readme&utm_campaign=sdk-android) (npm)
 
 ## Features
 
@@ -33,7 +33,7 @@ Using Claude Code, Cursor, Codex, or another AI coding agent? Install the ULink 
 npx skills add https://ulink.ly
 ```
 
-Then ask your assistant to **"setup ulink"** — it'll detect your Android project, configure your ULink dashboard, edit `build.gradle` and `AndroidManifest.xml`, and verify App Links. Works with 50+ AI agents via the [open agent-skills CLI](https://github.com/vercel-labs/skills). [Learn more →](https://docs.ulink.ly/getting-started/ai-setup)
+Then ask your assistant to **"setup ulink"** — it'll detect your Android project, configure your ULink dashboard, edit `build.gradle` and `AndroidManifest.xml`, and verify App Links. Works with 50+ AI agents via the [open agent-skills CLI](https://github.com/vercel-labs/skills). [Learn more →](https://docs.ulink.ly/getting-started/ai-setup?utm_source=github&utm_medium=readme&utm_campaign=sdk-android)
 
 ## Installation
 
@@ -515,7 +515,7 @@ lifecycleScope.launch {
 
 #### Idempotent Link Creation
 
-Pass `externalId` to avoid creating duplicates when the same share button is tapped repeatedly. ULink scopes the key to your project — repeat calls return the existing link instead of creating a new one. See the [docs](https://docs.ulink.ly/create-links/idempotent-link-creation) for full semantics.
+Pass `externalId` to avoid creating duplicates when the same share button is tapped repeatedly. ULink scopes the key to your project — repeat calls return the existing link instead of creating a new one. See the [docs](https://docs.ulink.ly/create-links/idempotent-link-creation?utm_source=github&utm_medium=readme&utm_campaign=sdk-android) for full semantics.
 
 ```kotlin
 val parameters = ULinkParameters.unified(
@@ -955,4 +955,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## Support
 
-For support and questions, please contact [support@ulink.ly](mailto:support@ulink.ly) or visit our [documentation](https://docs.ulink.ly).
+For support and questions, please contact [support@ulink.ly](mailto:support@ulink.ly) or visit our [documentation](https://docs.ulink.ly/?utm_source=github&utm_medium=readme&utm_campaign=sdk-android).
